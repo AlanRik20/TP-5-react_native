@@ -1,6 +1,15 @@
 {
   "expo": {
-    "name": "expo-camera-app",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Necesitamos la cámara para tomar fotos",
+          "microphonePermission": "Necesitamos el micrófono para grabar video con audio",
+          "recordAudioAndroid":true
+        }
+      ]
+    ],
     "slug": "expo-camera-app",
     "version": "1.0.0",
     "orientation": "portrait",
