@@ -1,6 +1,23 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
-    "strict": true
-  }
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.jsx",
+    "app/_layout.jsx",
+    "app/App.jsx",
+    "nativewind-env.d.ts",
+    "app/services/Api.js",
+    "app/services/Api.js",
+    "app/services/Api.js",
+    "app/components/barcode/index.js"
+  ]
 }
